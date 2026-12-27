@@ -1,13 +1,13 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Gobinda — Frontend and Web Developer" width="100%" />
+  <img src="assets/banner.svg" alt="Gobinda Sardar (@gobinda76) — Frontend and Web Developer" width="100%" />
 
   <br />
 
-  <a href="https://gobindasardar702.github.io/AnimeVerse/">
-    <img src="https://img.shields.io/badge/Live_Project-AnimeVerse-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Project: AnimeVerse" />
+  <a href="https://gobinda76.github.io/AnimeVerse/">
+    <img src="https://img.shields.io/badge/Live_Website-AnimeVerse-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Website: AnimeVerse" />
   </a>
-  <a href="https://github.com/gobindasardar702?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore-Repositories-1e293b?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories" />
+  <a href="https://github.com/gobinda76/AnimeVerse">
+    <img src="https://img.shields.io/badge/Source_Code-AnimeVerse-1e293b?style=for-the-badge&logo=github&logoColor=white" alt="Source Code: AnimeVerse" />
   </a>
 </div>
 
@@ -15,23 +15,31 @@
 
 ## About Me
 
-Hi, I'm **Gobinda** — a web developer focused on building fast, responsive, zero-bloat web applications with semantic HTML5, modern CSS, and modular JavaScript.
+Hi, I'm **Gobinda Sardar** (`@gobinda76`) — a web developer focused on crafting fast, responsive, zero-bloat web applications with semantic HTML5, modern CSS, and modular JavaScript.
 
-- Designing clean, mobile-friendly user interfaces with structured CSS design tokens
-- Integrating **GraphQL** and **REST APIs** with graceful error handling and fallback strategies
-- Shipping lightweight static web apps deployed cleanly via **GitHub Pages**
+- Designing clean, mobile-first interfaces powered by structured CSS design tokens
+- Building resilient **GraphQL** and **REST API** integrations with automatic fallbacks
+- Deploying lightweight, fast-loading web apps cleanly via **GitHub Pages**
 
 <br />
 
 <img src="assets/divider.svg" alt="" width="100%" />
 
-## Featured Projects
+## Featured Project
 
-| Project | Description | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **[AnimeVerse](https://github.com/gobindasardar702/AnimeVerse)** | Responsive anime discovery, streaming, weekly airing schedule & local watchlist app featuring AniList GraphQL integration, Jikan v4 REST fallback, live debounced search with `AbortController`, and deep-linked episode playback. | `HTML5` `CSS3` `JavaScript (ES6+)` `GraphQL` `REST` | [Live Demo](https://gobindasardar702.github.io/AnimeVerse/) · [Source](https://github.com/gobindasardar702/AnimeVerse) |
-| **[Animedex](https://github.com/gobindasardar702/Animedex)** | Lightweight, multi-page static anime catalog & browsing website *(archived legacy project)*. | `HTML5` `CSS3` `JavaScript` | [Source](https://github.com/gobindasardar702/Animedex) |
-| **[anime-koto](https://github.com/gobindasardar702/anime-koto)** | Single-page anime browsing and streaming interface prototype. | `HTML5` `CSS3` `JavaScript` | [Source](https://github.com/gobindasardar702/anime-koto) |
+### [AnimeVerse](https://github.com/gobinda76/AnimeVerse) — Anime Discovery & Streaming Web App
+
+> **Live site:** [gobinda76.github.io/AnimeVerse](https://gobinda76.github.io/AnimeVerse/) · **Source:** [github.com/gobinda76/AnimeVerse](https://github.com/gobinda76/AnimeVerse)
+
+A responsive, zero-framework web application for discovering, tracking, and streaming anime:
+
+| Highlight | Details |
+| :--- | :--- |
+| **API Architecture** | **AniList GraphQL API** primary catalog & weekly airing schedule with automatic **Jikan v4 REST API** fallback and offline sample catalog |
+| **Streaming Player** | Built-in responsive 16:9 episode player with **Sub / Dub** toggle, server switcher, range selector, and deep-linked anime detail modals (`#anime/:id`) |
+| **Search & Performance** | Debounced live search (`/` shortcut) with genre/format filters and `AbortController` request cancellation |
+| **Client Persistence** | Personal watchlist (*Watching*, *Plan to Watch*, *Completed*) and playback preferences stored locally in `localStorage` |
+| **Stack** | `HTML5` `CSS3` `JavaScript (ES6+)` `GraphQL` `REST APIs` `GitHub Pages` |
 
 <br />
 
@@ -62,5 +70,5 @@ Hi, I'm **Gobinda** — a web developer focused on building fast, responsive, ze
 <img src="assets/divider.svg" alt="" width="100%" />
 
 <div align="center">
-  <sub>Built with focus on simplicity, responsiveness, and resilient web architecture.</sub>
+  <sub>Focused on simplicity, responsive design, and resilient web architecture.</sub>
 </div>
